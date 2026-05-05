@@ -1,0 +1,15 @@
+{
+  "name": "mode-switcher-plugin",
+  "version": "1.0.0",
+  "description": "Figma plugin that switches a variable mode while preserving instance overrides on nested components.",
+  "main": "code.js",
+  "scripts": {
+    "build": "tsc --watch",
+    "build:once": "tsc"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.108.0",
+    "typescript": "^5.4.5"
+  }
+}
