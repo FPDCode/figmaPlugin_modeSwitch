@@ -1,6 +1,6 @@
 /// <reference types="@figma/plugin-typings" />
 
-figma.showUI(__html__, { width: 340, height: 480 });
+figma.showUI(__html__, { width: 320, height: 340, themeColors: true });
 
 type OverrideSnapshot = { [nodeId: string]: { [field: string]: any } };
 
